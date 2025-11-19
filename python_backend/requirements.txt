@@ -1,0 +1,28 @@
+# Food Detection System - Python Dependencies
+
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+
+# Computer Vision
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.1.0
+
+# Machine Learning (Optional - for advanced detection)
+# tensorflow==2.15.0
+# torch==2.1.0
+# torchvision==0.16.0
+# ultralytics==8.0.196  # For YOLO models
+
+# Utilities
+python-dotenv==1.0.0
+pathlib2==2.3.7
+requests==2.31.0  # For testing
+
+# Development
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
+

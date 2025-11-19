@@ -1,0 +1,160 @@
+/* Custom Styles for Enhanced Design */
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #1B8A5A, #065F46);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #065F46, #1B8A5A);
+}
+
+/* Card hover effects */
+.ant-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ant-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Table enhancements */
+.custom-table .ant-table-thead > tr > th {
+  background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+  font-weight: 600;
+  color: #1f2937;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.custom-table .ant-table-tbody > tr:hover > td {
+  background: #f0fdf4 !important;
+}
+
+/* Button enhancements */
+.ant-btn-primary {
+  box-shadow: 0 4px 6px -1px rgba(27, 138, 90, 0.3);
+}
+
+.ant-btn-primary:hover {
+  box-shadow: 0 10px 15px -3px rgba(27, 138, 90, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Input focus effects */
+.ant-input:focus,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: #1B8A5A;
+  box-shadow: 0 0 0 2px rgba(27, 138, 90, 0.1);
+}
+
+/* Menu item hover */
+.ant-menu-item:hover {
+  background: linear-gradient(to right, #f0fdf4, #ffffff) !important;
+}
+
+.ant-menu-item-selected {
+  background: linear-gradient(to right, #1B8A5A, #065F46) !important;
+  color: white !important;
+}
+
+.ant-menu-item-selected .anticon {
+  color: white !important;
+}
+
+/* Progress bar animations */
+.ant-progress-bg {
+  transition: width 1s ease-in-out;
+}
+
+/* Tag enhancements */
+.ant-tag {
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-weight: 500;
+}
+
+/* Avatar enhancements */
+.ant-avatar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Dropdown menu */
+.ant-dropdown-menu {
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+/* Calendar enhancements */
+.ant-picker-calendar {
+  border-radius: 12px;
+}
+
+.ant-picker-calendar-date {
+  border-radius: 8px;
+}
+
+/* Form item spacing */
+.ant-form-item {
+  margin-bottom: 24px;
+}
+
+/* Card header */
+.ant-card-head {
+  border-bottom: 2px solid #f0f0f0;
+}
+
+/* Loading spinner */
+.ant-spin-dot-item {
+  background-color: #1B8A5A;
+}
+
+/* Responsive text sizes */
+@media (max-width: 768px) {
+  .ant-typography {
+    font-size: 14px;
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(to right, #1B8A5A, #065F46);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
